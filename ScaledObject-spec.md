@@ -68,8 +68,8 @@ This setting is passed to the HPA definition that keda will create for a given d
 - [RabbitMQ Queues](#rabbitmq-queues)
 - [Kafka topics](#kafka-topics)
 - [Azure Storage Queues](#azure-storage-queues)
-- [Azure Service Bus Queues](#azure-servicebusqueues)
-- [Azure Service Bus Topics](#azure-servicebustopics)
+- [Azure Service Bus Queues](#azure-service-bus-queues)
+- [Azure Service Bus Topics](#azure-service-bus-topics)
 
 #### RabbitMQ Queues:
 
