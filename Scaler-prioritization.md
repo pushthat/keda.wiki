@@ -1,0 +1,26 @@
+The following are the scalers that are supported today and those that are planned
+
+## Triggers
+
+**Supported today**
+* Kafka
+* RabbitMQ
+* Azure Storage Queues
+* Azure Service Bus Queues
+* Azure Service Bus Topics
+* HTTP / Cloud Events (via side-by-side with Osiris / Knative / or other HTTP scale-to-zero components)
+
+**Planned**
+* Azure Event Hubs [#14](https://github.com/kedacore/keda/issues/14)
+* Azure Storage Blobs
+* Azure Cosmos DB
+* Azure Durable Functions
+
+**Help wanted**
+* AWS SQS [#138](https://github.com/kedacore/keda/issues/138)
+* AWS Kinesis
+* Google Cloud Pub/Sub
+* Kubernetes Events
+* MongoDB
+* CockroachDB
+* MQTT
