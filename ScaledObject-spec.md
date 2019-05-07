@@ -71,23 +71,6 @@ This setting is passed to the HPA definition that keda will create for a given d
 - [Azure Service Bus Queues](#azure-servicebusqueues)
 - [Azure Service Bus Topics](#azure-servicebustopics)
 
-#### Azure Storage Queues:
-
-Example: [`examples/azurequeue_scaledobject.yaml`](https://github.com/kedacore/keda/blob/master/examples/azurequeue_scaledobject.yaml)
-
-```yaml
-  triggers:
-  - type: azure-queue
-    metadata:
-      queueName: functionsqueue
-      queueLength: 5 # Optional. Queue length target for HPA. Default: 5 messages
-      connection: STORAGE_CONNECTIONSTRING_ENV_NAME
-```
-
-The "connection" value is the name of the environment variable your deployment uses to get the connection string. Usually resolved from a `Secret V1` or a `ConfigMap V1` collections. `env` and `envFrom` are both supported. 
-
-
-
 #### RabbitMQ Queues:
 
 Example: [`examples/rabbitmq_scaledobject.yaml`](https://github.com/kedacore/keda/blob/master/examples/rabbitmq_scaledobject.yaml)
@@ -114,6 +97,21 @@ Example: [`examples/kafka_scaledobject.yaml`](https://github.com/kedacore/keda/b
       topicName: test-topic
       lagThreshold: 5 # Optional. How much the stream is lagging on the current consumer group
 ```
+
+#### Azure Storage Queues:
+
+Example: [`examples/azurequeue_scaledobject.yaml`](https://github.com/kedacore/keda/blob/master/examples/azurequeue_scaledobject.yaml)
+
+```yaml
+  triggers:
+  - type: azure-queue
+    metadata:
+      queueName: functionsqueue
+      queueLength: 5 # Optional. Queue length target for HPA. Default: 5 messages
+      connection: STORAGE_CONNECTIONSTRING_ENV_NAME
+```
+
+The "connection" value is the name of the environment variable your deployment uses to get the connection string. Usually resolved from a `Secret V1` or a `ConfigMap V1` collections. `env` and `envFrom` are both supported. 
 
 #### Azure Service Bus Queues
 
